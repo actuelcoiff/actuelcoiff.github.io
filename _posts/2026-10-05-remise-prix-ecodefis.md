@@ -15,7 +15,6 @@ Grâce à la mise en place de mesures écoresponsables (création d'un bar à sh
 
 ![Remise des Prix 1](/assets/images/news/2026-10-05_remise_eco-defis_1.jpeg)  
 ![Remise des Prix 2](/assets/images/news/2026-10-05_remise_eco-defis_2.jpeg)  
-![Remise des Prix 3](/assets/images/news/2026-10-05_remise_eco-defis_3.jpeg)
 
 
 ## Plus d'Informations
