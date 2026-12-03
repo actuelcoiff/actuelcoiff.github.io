@@ -56,7 +56,7 @@ trust_labels:
 # Set show: true to display the banner, false to hide it
 holiday-banner:
   show: true
-  message: "Le salon sera fermé pour congés les samedis 26 décembre et 02 janvier."
+  message: "Le salon sera fermé exceptionnellement le samedi 26 décembre"
   reopen: ""
 # --- "Offres du Moment" button on the home page ---
 # Set show: true to display the button, false to hide it
