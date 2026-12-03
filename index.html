@@ -42,6 +42,12 @@ description: "Actuel Coiff, salon de coiffure mixte et espace coiffure enfant à
       <a href="{{ '/contact/' | relative_url }}" class="btn btn--solid">Nous contacter</a>
     </div>
 
+    {% if site.offers.show %}
+    <div class="hero-offers">
+      <a href="{{ '/offres-du-moment/' | relative_url }}" class="btn btn--offer">🎁 Offres du Moment</a>
+    </div>
+    {% endif %}
+
     {% if site.trust_labels and site.trust_labels.size > 0 %}
     <div class="hero-labels">
       {% for label in site.trust_labels %}

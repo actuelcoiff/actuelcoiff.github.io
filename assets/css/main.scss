@@ -992,3 +992,59 @@ body:has(.holiday-banner) .page-hero {
   .hero-actions { flex-direction: column; align-items: center; }
   .hero-title   { font-size: 2.4rem; }
 }
+
+
+/* ============================================================
+   OFFRES DU MOMENT — home button
+   ============================================================ */
+.hero-offers {
+  margin-top: 18px;
+  animation: fadeUp 1s 0.5s ease both;
+}
+
+.btn--offer {
+  background: #b85c38;              /* ← button background color */
+  border-color: #b85c38;
+  color: #ffffff;                   /* ← text color */
+}
+.btn--offer:hover {
+  background: #8f3e22;
+  border-color: #8f3e22;
+}
+
+/* ============================================================
+   OFFRES DU MOMENT — listing page
+   (the layout itself reuses .service-block from the Coiffure page)
+   ============================================================ */
+.service-block--no-img {
+  grid-template-columns: 1fr;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.offer-badge {
+  display: inline-block;
+  background: #b85c38;              /* ← badge color */
+  color: #ffffff;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  margin-bottom: 14px;
+}
+
+.offer-price {
+  font-family: var(--font-display);
+  font-size: 1.4rem;                /* ← price size */
+  color: var(--color-accent);       /* ← price color */
+  margin-top: 8px;
+}
+
+/* ============================================================
+   OFFRES DU MOMENT — images shown in full (no cropping)
+   ============================================================ */
+.offers-page .service-block__img img {
+  height: auto;          /* ← image keeps its own proportions */
+  object-fit: contain;
+}

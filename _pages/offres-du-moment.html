@@ -1,0 +1,41 @@
+---
+layout: page
+title: "Offres du Moment"
+subtitle: "Nos promotions"
+description: "Découvrez les offres du moment du salon Actuel Coiff à Rennes."
+permalink: /offres-du-moment/
+---
+
+<div class="services-page offers-page container">
+
+  {% assign offres = site.offres | sort: "order" %}
+
+  {% if site.offers.show == false or offres.size == 0 %}
+    <p style="text-align:center; color:var(--color-text-light); padding:60px 0;">
+      Aucune offre pour le moment. Revenez bientôt !
+    </p>
+  {% else %}
+
+    {% for offre in offres %}
+    <div class="service-block{% unless offre.image %} service-block--no-img{% endunless %}">
+
+      {% if offre.image %}
+      <div class="service-block__img">
+        <img src="{{ offre.image | relative_url }}" alt="{{ offre.title }}" loading="lazy" />
+      </div>
+      {% endif %}
+
+      <div class="service-block__text">
+        {% if offre.badge %}<span class="offer-badge">{{ offre.badge }}</span>{% endif %}
+        <h2>{{ offre.title }}</h2>
+        <div class="divider"></div>
+        {{ offre.content }}
+        {% if offre.price %}<p class="offer-price">{{ offre.price }}</p>{% endif %}
+      </div>
+
+    </div>
+    {% endfor %}
+
+  {% endif %}
+
+</div>

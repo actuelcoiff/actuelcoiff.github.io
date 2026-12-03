@@ -55,9 +55,13 @@ trust_labels:
 # --- Holiday banner ---#
 # Set show: true to display the banner, false to hide it
 holiday-banner:
-  show: false
-  message: "Le salon est fermé pour congés du 27 juillet au 17 août inclus."
-  reopen: "Réouverture le mardi 18 août à 08h30"
+  show: true
+  message: "Le salon sera fermé pour congés les samedis 26 décembre et 02 janvier."
+  reopen: ""
+# --- "Offres du Moment" button on the home page ---
+# Set show: true to display the button, false to hide it
+offers:
+  show: true
 
 # --- Build settings ---
 markdown:    kramdown
@@ -71,6 +75,8 @@ plugins:
 # --- Collections ---
 collections:
   gallery:
+    output: false
+  offres:
     output: false
 
 # Exclude from build
