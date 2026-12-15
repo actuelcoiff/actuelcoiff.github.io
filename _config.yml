@@ -56,8 +56,8 @@ trust_labels:
 # Set show: true to display the banner, false to hide it
 holiday-banner:
   show: true
-  message: "Le salon sera fermé exceptionnellement le samedi 26 décembre"
-  reopen: ""
+  message: "Le salon sera fermé exceptionnellement le samedi 26 décembre,"
+  reopen: "mais sera ouvert le lundi 21 décembre après-midi à partir de 14h"
 # --- "Offres du Moment" button on the home page ---
 # Set show: true to display the button, false to hide it
 offers:
